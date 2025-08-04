@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    height: 70px;
+    margin: 0;
+}
+
+.logo img{
+    position: absolute;
+    top: 12px; 
+    left: 25px;
+    height: 4.8rem;
+    width: 6rem;
+    display: block;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    object-fit: cover;
+    height: 50px;
+    width: 50px;
+}
+
+li {
+    padding: 20px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: transform ease-in-out 0.3s, color 0.3s;
+    display: block;
+}
+
+li a:hover {
+    transform: scale(1.1);
+    color:burlywood;
+}
+
+.username {
+    background-color:burlywood;
+    position: absolute;
+    right: 25px;
+    top: 14px;
+    padding: 10px;
+    color: white;
+    font-size: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 3px solid black;
+    border-radius: 20px;
+    transition: ease-in-out 0.3s;
+}
+
+.username:hover {
+    transform: scale(1.1);
+    background-color: black;
+    color: black;
+    cursor: pointer;
+}
+
+.username span{
+    font-weight: bold;
+    color: black;
+    transition: color 0.3s;
+}
+
+.username:hover span {
+    color: white;
+}
+
+.hero{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.left_div{
+    position: absolute;
+    top: 17%;
+    left: 130px;
+    font-size: 40px;
+}
+
+.h1{
+    color: rgb(68, 68, 68);
+}
+
+.h2{
+    color: rgb(37, 36, 36);
+}
+
+.h3{
+    color:#2f93ff;
+}
+
+.para{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    justify-content: center;
+    color: rgb(133, 133, 133);
+    font-size: 20px;
+    margin-top: 20px;
+    margin-right: 50%;
+    padding: 0 0 10px 0;
+}
+
+.btn{
+    color: white;
+    background-color: #2f93ff;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    transition: tranform ease-in-out 2s;
+}
+
+.btn:hover{
+    transform: scale(2s);
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.right_div img{
+    height: 400px;
+    background-color: white;
+    position: absolute;
+    top: 20%;
+    right: 5px;
+}
